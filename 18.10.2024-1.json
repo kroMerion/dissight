@@ -1,0 +1,25 @@
+{
+    "name": "Gerald Rivera",
+    "age": 48,
+    "address": {
+        "street": "Hodge Route",
+        "city": "Anthonyburgh",
+        "state": "Texas",
+        "zip": "99750"
+    },
+    "contact": {
+        "phone": "768-405-9822",
+        "servicePhone": "800703211"
+    },
+    "birthday": "1977-14-05",
+    "ip": "216.189.135.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Picture break peace speak less. Trip read series political. American better officer. Enjoy develop whom let industry now.\nNice party just indicate meeting. Court I mother leader deal commercial run.",
+        "bio": "Church meeting prepare the item side south public.\nMore scene sing four where interest election."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
