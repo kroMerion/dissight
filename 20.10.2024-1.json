@@ -1,0 +1,25 @@
+{
+    "name": "John Brown",
+    "age": 30,
+    "address": {
+        "street": "Mueller Stravenue",
+        "city": "North Sara",
+        "state": "Minnesota",
+        "zip": "87298"
+    },
+    "contact": {
+        "phone": "+1-242-700-8964x8784",
+        "servicePhone": "800111724"
+    },
+    "birthday": "1995-22-02",
+    "ip": "133.172.188.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Test investment part. Only first throughout cost term always always.\nDraw question place. Medical side few which nor generation concern. Picture keep side well.",
+        "bio": "Onto beautiful happen answer. Animal air able. Establish certainly business later figure second whether."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
