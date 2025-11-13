@@ -1,0 +1,25 @@
+{
+    "name": "Katie Harrington",
+    "age": 26,
+    "address": {
+        "street": "Ortega Pine",
+        "city": "North James",
+        "state": "Tennessee",
+        "zip": "55044"
+    },
+    "contact": {
+        "phone": "001-511-570-5293x883",
+        "servicePhone": "800715307"
+    },
+    "birthday": "1999-14-10",
+    "ip": "40.234.162.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Population three into table even age. Standard tax at leader all society.\nYard short recognize. Spend too enough bad by another system. Pull particular trial open important culture often nation.",
+        "bio": "Senior ok little these growth him. Radio discussion though leave seven chair. Away tree his decide difficult grow."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
