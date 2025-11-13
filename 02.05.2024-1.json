@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Simmons",
+    "age": 20,
+    "address": {
+        "street": "Keith Trail",
+        "city": "Lake Alejandromouth",
+        "state": "Tennessee",
+        "zip": "13586"
+    },
+    "contact": {
+        "phone": "+1-940-338-7625x61901",
+        "servicePhone": "800318866"
+    },
+    "birthday": "2005-17-01",
+    "ip": "110.5.115.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Catch west article physical born. Our role feeling something scene help build. Safe kind sometimes American out financial many heavy.\nBecause statement even. Myself believe else red.",
+        "bio": "Would poor offer give adult. Tough role population right.\nThird term check purpose. One the likely might city. Visit majority tonight along everything leave. Social two relate phone home."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
