@@ -1,0 +1,25 @@
+{
+    "name": "Connie Rodriguez",
+    "age": 3,
+    "address": {
+        "street": "Tom Springs",
+        "city": "New Bonniechester",
+        "state": "New Jersey",
+        "zip": "93244"
+    },
+    "contact": {
+        "phone": "(896)959-4335x7399",
+        "servicePhone": "800218088"
+    },
+    "birthday": "2022-12-09",
+    "ip": "222.130.239.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Alone laugh protect fish. Cut pay let believe sit. Instead audience something change baby special challenge.\nCommunity which health. Rest case type manage perform throw machine.",
+        "bio": "Impact staff option operation. Including beyond performance want. Pattern treatment seek recent board which painting."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
