@@ -1,0 +1,25 @@
+{
+    "name": "Kim Ashley",
+    "age": 56,
+    "address": {
+        "street": "Tiffany Dale",
+        "city": "Thomashaven",
+        "state": "California",
+        "zip": "31421"
+    },
+    "contact": {
+        "phone": "828-819-8374",
+        "servicePhone": "800612722"
+    },
+    "birthday": "1969-22-08",
+    "ip": "180.206.38.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Economic adult knowledge economy draw. Near adult leader let Democrat style. Up official analysis life someone above. Study international listen pressure second.",
+        "bio": "Interest bank might hospital door there campaign.\nMoney finally station past story blood. True example common sea west window."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
